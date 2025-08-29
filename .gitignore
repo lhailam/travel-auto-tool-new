@@ -1,0 +1,6 @@
+/build
+/*.csv
+/venv
+/*.spec
+/*.exe
+/*.zip

@@ -1,0 +1,40 @@
+{
+    "C:/Users/ADMIN/Downloads/ghép 296/1 Vũ Minh Phúc (3).jpg": {
+        "cccd": "036097013260",
+        "ngay_cccd": "08052021",
+        "ho_ten": "Vũ Minh Phúc",
+        "ngay_sinh": "09111997",
+        "gioi_tinh": "M",
+        "tinh": "Nam Định",
+        "ky_tu_tinh": "NB",
+        "ma_tinh": "113",
+        "huyen": "Trực Ninh",
+        "ma_huyen": "11311",
+        "xa": "Trực Thái",
+        "ten_xa": "Xã Trực Thái",
+        "dia_chi": "Xóm 4",
+        "data": "036097013260|163422416|Vũ Minh Phúc|09111997|Nam|Xóm 4, Trực Thái, Trực Ninh, Nam Định|08052021",
+        "cong_van": "TLT-123",
+        "ky_tu_noi_sinh": "ND",
+        "ten_noi_sinh": "Nam Định"
+    },
+    "C:/Users/ADMIN/Downloads/ghép 296/2 Vi Thị Diệu Ly (5).jpg": {
+        "cccd": "020196008310",
+        "ngay_cccd": "12052022",
+        "ho_ten": "Vi Thị Diệu Ly",
+        "ngay_sinh": "15061996",
+        "gioi_tinh": "F",
+        "tinh": "Lạng Sơn",
+        "ky_tu_tinh": "LS",
+        "ma_tinh": "209",
+        "huyen": "Thành phố Lạng Sơn",
+        "ma_huyen": "20901",
+        "xa": "Hoàng Đồng",
+        "ten_xa": "Xã Hoàng Đồng",
+        "dia_chi": "Thôn Hoàng Thượng",
+        "data": "020196008310|082265003|Vi Thị Diệu Ly|15061996|Nữ|Thôn Hoàng Thượng, Hoàng Đồng, Thành phố Lạng Sơn, Lạng Sơn|12052022",
+        "cong_van": "TLT-123",
+        "ky_tu_noi_sinh": "LS",
+        "ten_noi_sinh": "Lạng Sơn"
+    }
+}
